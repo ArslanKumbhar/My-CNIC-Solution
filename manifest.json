@@ -1,0 +1,16 @@
+{
+  "name": "Copy Desk — Print-Ready Card Copies",
+  "short_name": "Copy Desk",
+  "description": "Offline tool for processing CNIC/ID card copies with document scan filters, auto-crop, and PDF export.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f3ea",
+  "theme_color": "#1f6f5c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
